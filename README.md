@@ -19,7 +19,7 @@ while (alive)
 ````
 
 * 🎓 Student at 42
-* 💻 Currently focused on low-level programming with C
+* 💻 Currently focused on low-level programming with C and C++
 * 🌱 Learning Front-End and UI/UX fundamentals
 * 🧠 Interested in graphics programming, systems, networking and design
 * ⚡ Exploring how code, creativity and interfaces collide
