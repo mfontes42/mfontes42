@@ -35,6 +35,7 @@ while (alive)
 <img src="https://skillicons.dev/icons?i=html" height="50" alt="HTML"/>
 <img src="https://skillicons.dev/icons?i=css" height="50" alt="CSS"/>
 <img src="https://skillicons.dev/icons?i=git" height="50" alt="Git"/>
+<img src="https://skillicons.dev/icons?i=github" height="50" alt="GitHub"/>
 
 </p>
 
