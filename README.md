@@ -33,6 +33,7 @@ while (alive)
 <img src="https://skillicons.dev/icons?i=c" height="50" alt="C language"/>
 <img src="https://skillicons.dev/icons?i=cpp" height="50" alt="C++ language"/>
 <img src="https://skillicons.dev/icons?i=html" height="50" alt="HTML"/>
+<img src="https://skillicons.dev/icons?i=css" height="50" alt="CSS"/>
 <img src="https://skillicons.dev/icons?i=git" height="50" alt="Git"/>
 
 </p>
