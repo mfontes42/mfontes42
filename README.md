@@ -58,7 +58,7 @@ while (alive)
 * 🔥 Working on projects from 42
 * 🧩 Improving problem solving and algorithmic thinking
 * 🎨 Studying Front-End and UI/UX design
-* 🕹️ Exploring graphics with MiniLibX and Cub3D
+* 🕹️ Exploring graphics with MiniLibX and projects in 3D
 
 ---
 
